@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zenon Roleplay</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --accent-color: #1e90ff;
+  }
+  [data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --accent-color: #1e90ff;
+  }
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    scroll-behavior: smooth;
+  }
+  header {
+    position: relative;
+    height: 100vh;
+    background: url('535638ee-ae95-4ea7-b1e1-11daab253114.png') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 4rem;
+    margin: 0;
+    color: var(--accent-color);
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+  }
+  header p {
+    font-size: 1.5rem;
+    max-width: 700px;
+    margin-top: 20px;
+  }
+  .btn-discord {
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: var(--accent-color);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    text-decoration: none;
+  }
+  .btn-discord:hover {
+    opacity: 0.8;
+  }
+  section {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  h2 {
+    color: var(--accent-color);
+    margin-bottom: 20px;
+    font-size: 2rem;
+  }
+  pre {
+    background: rgba(0,0,0,0.05);
+    padding: 20px;
+    overflow-x: auto;
+    border-radius: 8px;
+  }
+  .theme-switch {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background: var(--accent-color);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  /* Parallax effect */
+  .parallax {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .server-info, .whitelist-info {
+    background: rgba(30,144,255,0.05);
+    border-left: 5px solid var(--accent-color);
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+  }
+  a {
+    color: var(--accent-color);
+    text-decoration: none;
+  }
+</style>
+</head>
+<body data-theme="light">
+
+<button class="theme-switch" onclick="toggleTheme()">Skift Tema</button>
+
+<header class="parallax">
+  <h1>Zenon Roleplay</h1>
+  <p>Zenon RP er en seriøs og engageret FiveM RP-server med realistisk økonomi, stærkt fællesskab, whitelisted jobs og aktiv staff. Bliv en del af fællesskabet i dag!</p>
+  <a href="https://discord.gg/KfPHgPmG" target="_blank" class="btn-discord">Join Discord</a>
+</header>
+
+<section>
+  <h2>Server Info</h2>
+  <div class="server-info">
+    <p><strong>IP:</strong> 123.456.78.90</p>
+    <p><strong>Slots:</strong> 32</p>
+    <p><strong>Gamemode:</strong> Serious RP</p>
+  </div>
+
+  <h2>Whitelist / Ansøgning</h2>
+  <div class="whitelist-info">
+    <p>For at deltage på Zenon RP skal du udfylde vores whitelist-ansøgning i Discord. Dette sikrer realistisk og engageret RP.</p>
+    <a href="https://discord.gg/KfPHgPmG" target="_blank" class="btn-discord">Ansøg nu</a>
+  </div>
+
+  <h2>Regler</h2>
+  <pre>
+🌐 Generelle Regler
+1.1 Ansvar: Spillerens ansvar at kende reglerne.
+1.2 Serverens Ret: Ledelsen kan udelukke skadelige spillere.
+1.3 Cheats: Ingen cheats, scripts eller modmenuer.
+1.4 Bug Abuse: Misbrug af fejl medfører ban.
+1.5 FiveM TOS: Ingen handel med in-game værdier for rigtige penge.
+1.6 Supportsystem: Misbrug af tickets kan medføre sanktioner.
+
+🎭 Roleplay
+2.1 RP-Krav: Realistisk RP forventes.
+2.2 Opførsel: Respektfuld og moden adfærd.
+2.3 Karakterkrav: Navn og opførsel skal være realistisk.
+... (Resten af reglerne indsættes her)
+  </pre>
+</section>
+
+<script>
+function toggleTheme() {
+  const body = document.body;
+  if (body.getAttribute("data-theme") === "light") {
+    body.setAttribute("data-theme", "dark");
+  } else {
+    body.setAttribute("data-theme", "light");
+  }
+}
+</script>
+
+</body>
+</html>
